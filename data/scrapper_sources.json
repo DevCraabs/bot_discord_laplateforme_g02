@@ -1,0 +1,23 @@
+{
+  "web": [
+    "https://dev.to",
+    "https://css-tricks.com/",
+    "https://www.smashingmagazine.com/"
+  ],
+  "software": [
+    "https://thenewstack.io/",
+    "https://stackoverflow.blog/"
+  ],
+  "data": [
+    "https://towardsdatascience.com/",
+    "https://www.kdnuggets.com/"
+  ],
+  "cyber": [
+    "https://thehackernews.com/",
+    "https://www.darkreading.com/"
+  ],
+  "gamedev": [
+    "https://gamedeveloper.com/",
+    "https://www.gamasutra.com/"
+  ]
+}
